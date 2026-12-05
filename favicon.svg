@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="gold" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0" stop-color="#ffe9a8"/><stop offset=".4" stop-color="#ffc94d"/><stop offset=".7" stop-color="#e8962c"/><stop offset="1" stop-color="#b26a12"/>
+    </linearGradient>
+    <clipPath id="cupClip">
+      <path clip-rule="evenodd" d="M12 3 H18 V5 H21 V8 C 21 10.5 19 12.5 16.6 12.9 C 15.4 13.9 14.1 15.5 13 16.9 V19 L14.2 19 L16.4 20.2 H7.6 L9.8 19 H11 V16.9 C 9.9 15.5 8.6 13.9 7.4 12.9 C 5 12.5 3 10.5 3 8 V5 H6 V3 Z M18 7 V10.8 C 19.2 10.4 20 9.3 20 8 V7 Z M6 7 V10.8 C 4.8 10.4 4 9.3 4 8 V7 Z"/>
+    </clipPath>
+  </defs>
+  <g id="background">
+    <rect width="512" height="512" fill="#0b0d29"/>
+  </g>
+  <g id="foreground" transform="translate(0 10.9)">
+    <g transform="translate(256 288) scale(11) translate(-12 -12)">
+      <path fill="url(#gold)" fill-rule="evenodd" d="M12 3 H18 V5 H21 V8 C 21 10.5 19 12.5 16.6 12.9 C 15.4 13.9 14.1 15.5 13 16.9 V19 L14.2 19 L16.4 20.2 H7.6 L9.8 19 H11 V16.9 C 9.9 15.5 8.6 13.9 7.4 12.9 C 5 12.5 3 10.5 3 8 V5 H6 V3 Z M18 7 V10.8 C 19.2 10.4 20 9.3 20 8 V7 Z M6 7 V10.8 C 4.8 10.4 4 9.3 4 8 V7 Z"/>
+      <g clip-path="url(#cupClip)"><path d="M10.6 6.3 L11.5 8.2 L13.4 9.1 L11.5 10 L10.6 11.9 L9.7 10 L7.8 9.1 L9.7 8.2 Z" fill="#ffe9a8" opacity=".95"/></g>
+    </g>
+    <g transform="translate(0 16)">
+      <path d="M196 150 L316 150 L316 194 C 292 210 220 210 196 194 Z" fill="#7c5cff" stroke="#00eeff" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M256 96 L392 138 L256 180 L120 138 Z" fill="#7c5cff" stroke="#00eeff" stroke-width="4" stroke-linejoin="round"/>
+      <circle cx="256" cy="138" r="8" fill="#00eeff"/>
+      <path d="M392 138 L392 196" stroke="#00eeff" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="392" cy="202" r="9" fill="#00eeff"/>
+      <path d="M388 208 L384 234 M396 208 L400 234" stroke="#00eeff" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
