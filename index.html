@@ -213,6 +213,9 @@ h3{font-size:18px}
 .feature-ic svg{width:24px;height:24px}
 .feature h3{margin-bottom:8px}
 .feature p{color:var(--text-dim);font-size:15px}
+.feature h3 a:hover{color:var(--accent)}
+.feature .inline-link{display:inline-block;margin-top:12px;font-size:15px}
+@media(min-width:900px) and (max-width:1080px){ .site-nav{gap:16px;font-size:14px} }
 
 /* ── Галерея экранов ── */
 .shots{display:flex;gap:22px;overflow-x:auto;padding:6px 20px 24px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
@@ -403,6 +406,7 @@ body.modal-open{overflow:hidden}
       <a href="#how">Как играть</a>
       <a href="#features">Возможности</a>
       <a href="#shots">Экраны</a>
+      <a href="/guide/">Гид</a>
       <a href="#faq">Вопросы</a>
     </nav>
     <a class="btn btn-primary btn-sm" href="#download">
@@ -417,6 +421,7 @@ body.modal-open{overflow:hidden}
     <a href="#features">Возможности</a>
     <a href="#shots">Экраны</a>
     <a href="#cases">Когда играть</a>
+    <a href="/guide/">Гид</a>
     <a class="btn btn-primary" href="#download">
       <svg aria-hidden="true"><use href="#i-download"/></svg>Скачать
     </a>
@@ -603,6 +608,37 @@ body.modal-open{overflow:hidden}
     </div>
   </section>
 
+<!-- ── Гид ── -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Гид</span>
+        <h2>Как провести игру</h2>
+        <p>Подробные инструкции для ведущего: подготовка, игра без интернета и сценарий корпоратива.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card feature">
+          <div class="feature-ic"><svg aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3><a href="/how-to-play/">Как провести викторину</a></h3>
+          <p>Пошаговый план: установка, общая Wi-Fi сеть, подключение гостей по QR-коду и советы ведущему.</p>
+          <a class="inline-link" href="/how-to-play/">Читать</a>
+        </div>
+        <div class="card feature">
+          <div class="feature-ic"><svg aria-hidden="true"><use href="#i-wifi-off"/></svg></div>
+          <h3><a href="/offline/">Викторина без интернета</a></h3>
+          <p>Как играть без роутера и мобильного интернета: точка доступа, дача, поездка и ТВ.</p>
+          <a class="inline-link" href="/offline/">Читать</a>
+        </div>
+        <div class="card feature">
+          <div class="feature-ic"><svg aria-hidden="true"><use href="#i-users"/></svg></div>
+          <h3><a href="/corporate/">Викторина на корпоратив</a></h3>
+          <p>Сценарий вечера, команды, большой экран и чек-лист подготовки за 15 минут.</p>
+          <a class="inline-link" href="/corporate/">Читать</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 <!-- ── Скачивание ── -->
   <section id="download">
     <div class="container">
@@ -755,6 +791,7 @@ body.modal-open{overflow:hidden}
       <div class="footer-col">
         <a href="#how">Как играть</a>
         <a href="#features">Возможности</a>
+        <a href="/guide/">Гид</a>
         <a href="#download">Скачать</a>
         <a href="#faq">Вопросы</a>
       </div>
