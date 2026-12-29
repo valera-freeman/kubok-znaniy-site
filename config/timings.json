@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-26.1",
+  "version": "2026-12-29.1",
   "enabled": true,
   "host": {
     "startDelayMs": 8500,
@@ -9,8 +9,8 @@
     "statsMs": 7000,
     "auctionMs": 20000,
     "auctionSummaryMs": 7000,
-    "sortExplainerMs": 8000,
-    "orderExplainerMs": 8000,
+    "sortExplainerMs": 6640,
+    "orderExplainerMs": 4340,
     "topicVoteMs": 10000,
     "topicVoteResultMs": 3500,
     "startGraceMs": 3000,
