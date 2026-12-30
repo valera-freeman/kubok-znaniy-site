@@ -83,15 +83,18 @@
     if (!el) return;
     var href = el.getAttribute('href') || '';
     var apk = el.getAttribute('data-apk');
+    var rustore = el.getAttribute('data-rustore');
     var isStore = /rustore\.ru/i.test(href);
 
-    if (isStore && apk === 'phone') return add('dl_rustore_phone');
-    if (isStore && apk === 'tv') return add('dl_rustore_tv');
+    // Ссылки RuStore помечены data-rustore (data-apk у них нет: его href подменяется на APK при сборке)
+    if (isStore && rustore === 'phone') return add('dl_rustore_phone');
+    if (isStore && rustore === 'tv') return add('dl_rustore_tv');
     if (apk === 'phone') return add('dl_phone');
     if (apk === 'tv') return add('dl_tv');
-    if (el.closest('.site-header') && href === '#download') return add('dl_header');
+    // В шапке/меню страниц гида ссылка ведёт на /#download, на главной — на #download.
+    if (el.closest('.site-header') && /(^|\/)#download$/.test(href)) return add('dl_header');
     if (el.getAttribute('data-modal') === 'updates') return add('updates_open');
-    if (/^privacy(\/|$|\.html)/i.test(href) || href.indexOf('privacy/') === 0) return add('privacy_open');
+    // privacy_open считается один раз при загрузке /privacy/ (ниже), а не кликом + загрузкой.
     if (/^mailto:/i.test(href)) return add('feedback_click');
   }
   document.addEventListener('click', onClick, true);
@@ -141,5 +144,7 @@
   window.addEventListener('pagehide', flush);
   document.addEventListener('visibilitychange', function () { if (document.hidden) flush(); });
 
-  add('landing_open');
+  // На /privacy/ не считаем «открытие лендинга» — только privacy_open
+  if (/^\/privacy(\/|$)/i.test(location.pathname || '')) add('privacy_open');
+  else add('landing_open');
 })();

@@ -1,6 +1,8 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ru" data-rustore="soon">
 <head>
+<meta name="kz-build" content="online">
+<meta name="kz-rustore" content="soon">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0b0d29">
@@ -8,6 +10,7 @@
 <title>Как провести викторину для компании — пошаговая инструкция | Кубок Знаний</title>
 <meta name="description" content="Как провести викторину для компании: подготовка, подключение гостей по QR-коду, Wi-Fi без интернета и ТВ-экран. Инструкция для ведущего.">
 <meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Как провести викторину для компании — пошаговая инструкция | Кубок Знаний">
 <meta property="og:description" content="Как провести викторину для компании: подготовка, подключение гостей по QR-коду, Wi-Fi без интернета и ТВ-экран. Инструкция для ведущего.">
 <meta property="og:image" content="https://kubok-znaniy.ru/assets/og.png">
@@ -26,6 +29,8 @@
   "description": "Как провести викторину для компании: подготовка, подключение гостей по QR-коду, Wi-Fi без интернета и ТВ-экран. Инструкция для ведущего.",
   "image": "https://kubok-znaniy.ru/assets/og.png",
   "inLanguage": "ru",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-25",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://kubok-znaniy.ru/how-to-play/"
@@ -66,6 +71,22 @@
   ]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Как провести викторину для компании",
+  "description": "Пошаговая инструкция для ведущего: установка, общая Wi-Fi сеть, создание игры, подключение гостей по QR-коду и игра.",
+  "inLanguage": "ru",
+  "step": [
+    { "@type": "HowToStep", "position": 1, "name": "Установите приложение ведущего", "url": "https://kubok-znaniy.ru/how-to-play/#step-1" },
+    { "@type": "HowToStep", "position": 2, "name": "Соберите всех в одной Wi-Fi сети", "url": "https://kubok-znaniy.ru/how-to-play/#step-2" },
+    { "@type": "HowToStep", "position": 3, "name": "Создайте игру", "url": "https://kubok-znaniy.ru/how-to-play/#step-3" },
+    { "@type": "HowToStep", "position": 4, "name": "Подключите гостей по QR-коду", "url": "https://kubok-znaniy.ru/how-to-play/#step-4" },
+    { "@type": "HowToStep", "position": 5, "name": "Играйте и покажите финал", "url": "https://kubok-znaniy.ru/how-to-play/#step-5" }
+  ]
+}
+</script>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/assets/icon-192.png">
@@ -101,7 +122,7 @@
 html{scroll-behavior:smooth}
 body{
   font-family:var(--font-main);color:var(--text);background:var(--bg);
-  background-image:var(--bg-page);background-attachment:fixed;
+  background-image:var(--bg-page);
   -webkit-font-smoothing:antialiased;line-height:1.55;
   hyphens:none;overflow-wrap:normal;word-break:normal;
 }
@@ -324,8 +345,8 @@ h3{font-size:18px}
 .footer-brand .brand-mark{width:38px;height:38px}
 .site-footer p{color:var(--text-dim);font-size:14px;margin-top:14px;max-width:44ch}
 .footer-col h4{font-family:var(--font-cond);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-faint);margin-bottom:14px}
-.footer-col a,.footer-col button{display:block;width:100%;text-align:left;background:none;border:0;cursor:pointer;
-  color:var(--text-mid);font-size:15px;font-family:inherit;padding:5px 0}
+.footer-col a,.footer-col button{display:flex;align-items:center;width:100%;min-height:44px;text-align:left;background:none;border:0;cursor:pointer;
+  color:var(--text-mid);font-size:15px;font-family:inherit;padding:0}
 .footer-col a:hover,.footer-col button:hover{color:var(--accent)}
 .footer-bottom{margin-top:32px;padding-top:20px;border-top:1px solid rgba(255,255,255,.07);
   display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px;color:var(--text-faint)}
@@ -345,6 +366,7 @@ h3{font-size:18px}
 .modal-body{padding:20px 24px;overflow:auto;color:var(--text-mid);font-size:15px}
 .modal-body p{margin-bottom:12px}
 .modal-body p:last-child{margin-bottom:0}
+.rustore-soon{opacity:.72;cursor:default}
 .muted{color:var(--text-faint)}
 .rel{padding:0}
 .rel + .rel{margin-top:22px;padding-top:20px;border-top:1px solid var(--stroke)}
@@ -405,7 +427,9 @@ body.modal-open{overflow:hidden}
 .prose a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
 .prose a:hover{filter:brightness(1.08)}
 .prose strong{color:var(--text);font-weight:800}
-.prose .install{grid-template-columns:1fr;margin:20px 0}
+.prose .install{grid-template-columns:minmax(0,1fr);margin:20px 0}
+.prose .install li{min-width:0}
+.prose .plan-steps li a{overflow-wrap:break-word}
 .plan-hint{font-size:14px;color:var(--text-dim);margin-bottom:4px}
 .plan-steps li{padding:0}
 .plan-steps li a{position:relative;display:block;padding:20px 44px 20px 64px;border-radius:inherit;color:inherit;font-weight:inherit;text-decoration:none}
@@ -444,6 +468,62 @@ body.menu-open .sticky-cta{display:none}
 .hub .grid-3{margin-top:0}
 .hub-card .inline-link{display:inline-block;margin-top:14px;font-size:15px}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Нужен ли интернет?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Ведущий и гости должны быть в одной Wi-Fi сети, подключение к интернету не требуется."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужно ли гостям устанавливать приложение?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет. Гости открывают игру в браузере по QR-коду или адресу. Приложение нужно только ведущему."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Подойдёт ли iPhone гостю?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. Гостям не нужно приложение: игра открывается в браузере, в том числе на iPhone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько человек может играть?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "От 2 до 8 подключённых устройств, включая ведущего. Если гостей больше, играйте командами."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли вывести игру на телевизор?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, если есть Android TV. Телевизор и телефон ведущего должны быть в одной Wi-Fi сети."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Где скачать приложение?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Установите APK по кнопке «Скачать для Android». Скоро приложение появится в RuStore. Гостям приложение не нужно."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -536,10 +616,12 @@ body.menu-open .sticky-cta{display:none}
         <ul class="facts article-facts">
           <li><svg aria-hidden="true"><use href="#i-users"/></svg><span><b>2–8</b> человек</span></li>
           <li><svg aria-hidden="true"><use href="#i-wifi-off"/></svg><span>без интернета</span></li>
-          <li><svg aria-hidden="true"><use href="#i-android"/></svg><span>Android 7.0+</span></li>
+          <li><svg aria-hidden="true"><use href="#i-android"/></svg><span>Android 8.0+</span></li>
         </ul>
         <div class="article-cta">
-          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.193/KubokZnaniy-phone-1.193.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+          
+          <span class="btn btn-ghost rustore-soon" aria-disabled="true"><svg aria-hidden="true"><use href="#i-download"/></svg>Скоро в RuStore</span>
           <a class="btn btn-ghost" href="#plan">План вечера</a>
         </div>
       </header>
@@ -549,7 +631,7 @@ body.menu-open .sticky-cta{display:none}
 
 <h2 id="prepare">Что подготовить</h2>
 <ul>
-  <li><strong>Телефон ведущего</strong> на Android 7.0 или новее.</li>
+  <li><strong>Телефон ведущего</strong> на Android 8.0 или новее.</li>
   <li><strong>Приложение «Кубок Знаний»</strong> — его ставит только ведущий. <a href="/#download">Скачать APK</a>.</li>
   <li><strong>Wi-Fi сеть</strong> — домашний роутер, офисная сеть или точка доступа с телефона ведущего.</li>
   <li><strong>2–8 участников</strong> с телефонами на Android или iPhone. Гостям приложение не нужно.</li>
@@ -586,7 +668,7 @@ body.menu-open .sticky-cta{display:none}
   <li>Откройте приложение и нажмите «Создать игру».</li>
   <li>Выберите темы — всего их 26.</li>
   <li>Выберите сложность и количество вопросов.</li>
-  <li>При желании выберите режим: классика, аукцион, «Расставь по порядку», блиц и другие — всего 12.</li>
+  <li>При желании выберите один из 12 режимов: «20 вопросов», «Забег на 2000», «Блиц-штурм», «Самый быстрый», «Сортировка», «Расставь по порядку», «Да или нет», «Без таймера», «Быстро 20», «С детьми», «Хардкор» и «Музыкальный».</li>
 </ul>
 <p>Для первой игры достаточно 2–3 знакомых тем и небольшого числа вопросов: так компания быстрее втянется. Темы и сложность можно менять от игры к игре.</p>
 
@@ -598,16 +680,16 @@ body.menu-open .sticky-cta{display:none}
 
 <h2 id="step-5">Шаг 5. Играйте</h2>
 <p>Ведущий запускает вопрос, и он появляется на всех устройствах. Каждый отвечает на своём телефоне, ведущий играет вместе со всеми. Вопросы бывают с вариантами, с вводом ответа, «да/нет», сортировками, «Расставь по порядку», ребусами и музыкальными фрагментами.</p>
-<p>В игре есть подсказки — «50 на 50», «+60 секунд» и «Спросить остальных». После ответа показывается правильный вариант, а в конце — финальный экран с победителем.</p>
+<p>В игре есть подсказки — «50 на 50», «Открыть буквы», «Добавить время» и «Спросить остальных». После ответа показывается правильный вариант, а в конце — финальный экран с победителем.</p>
 <p>Если есть Android TV, включите ТВ-приложение: телевизор и телефон ведущего должны быть в одной Wi-Fi сети. Телевизор найдёт игру сам или покажет список — выберите свою. Гости по-прежнему отвечают с телефонов.</p>
 
 <div class="figure-grid">
   <figure class="figure">
-    <div class="device device-phone"><img src="/assets/lobby.png" width="390" height="844" loading="lazy" alt="Комната ожидания: гости подключаются к игре"></div>
+    <div class="device device-phone"><picture><source srcset="/assets/lobby.webp" type="image/webp"><img src="/assets/lobby.png" width="390" height="844" loading="lazy" alt="Комната ожидания: гости подключаются к игре"></picture></div>
     <figcaption>Гости подключаются</figcaption>
   </figure>
   <figure class="figure">
-    <div class="device device-phone"><img src="/assets/question.png" width="390" height="844" loading="lazy" alt="Экран вопроса с вариантами ответа и таймером"></div>
+    <div class="device device-phone"><picture><source srcset="/assets/question.webp" type="image/webp"><img src="/assets/question.png" width="390" height="844" loading="lazy" alt="Экран вопроса с вариантами ответа и таймером"></picture></div>
     <figcaption>Вопрос с подсказками</figcaption>
   </figure>
 </div>
@@ -645,6 +727,10 @@ body.menu-open .sticky-cta{display:none}
     <summary>Можно ли вывести игру на телевизор?</summary>
     <p>Да, если есть Android TV. Телевизор и телефон ведущего должны быть в одной Wi-Fi сети.</p>
   </details>
+  <details>
+    <summary>Где скачать приложение?</summary>
+    <p>Установите APK по кнопке «Скачать для Android». Скоро приложение появится в RuStore. Гостям приложение не нужно.</p>
+  </details>
 </div>
         </div>
         <aside class="article-aside">
@@ -663,8 +749,8 @@ body.menu-open .sticky-cta{display:none}
           <div class="card aside-cta">
             <span class="eyebrow">Приложение</span>
             <h3>Кубок Знаний</h3>
-            <p>130 МБ · Android 7.0+</p>
-            <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.193/KubokZnaniy-phone-1.193.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+            <p>156 МБ · Android 8.0+</p>
+            <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
           </div>
         </aside>
       </div>
@@ -678,9 +764,10 @@ body.menu-open .sticky-cta{display:none}
       <div class="updates-text">
         <span class="eyebrow">Скачать бесплатно</span>
         <h3>Кубок Знаний для Android</h3>
-        <p>130 МБ · Android 7.0+. Гостям приложение не нужно: они подключаются по QR-коду.</p>
+        <p>156 МБ · Android 8.0+. Гостям приложение не нужно: они подключаются по QR-коду.</p>
+        <p>Бесплатно, без покупок. В приложении показывается реклама; в партии, веб-клиенте гостей и на ТВ её нет. 12+.</p>
       </div>
-      <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.193/KubokZnaniy-phone-1.193.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+      <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
     </div>
   </div>
 </section>
@@ -744,9 +831,9 @@ body.menu-open .sticky-cta{display:none}
   </div>
 </footer>
 
-<a class="sticky-cta" id="sticky-cta" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.193/KubokZnaniy-phone-1.193.apk" aria-label="Скачать для Android, 130 МБ">
+<a class="sticky-cta" id="sticky-cta" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk" aria-label="Скачать для Android, 156 МБ" inert aria-hidden="true">
   <svg aria-hidden="true"><use href="#i-download"/></svg>
-  <span><b>Скачать для Android</b><span>130 МБ</span></span>
+  <span><b>Скачать для Android</b><span>156 МБ</span></span>
 </a>
 
 <script>
@@ -842,14 +929,62 @@ const set = (sel, u) => { if (u) document.querySelectorAll(sel).forEach((a) => {
 })();
 
 /* Модалка: история обновлений. */
+const releasesUrl = 'https://github.com/' + CFG.repo + '/releases';
+const updFocusable = (root) => [...root.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+  .filter((el) => !el.hidden && !el.hasAttribute('inert') && el.getClientRects().length > 0);
 let updatesLoaded = false;
-async function loadUpdates() {
-  if (updatesLoaded) return;
-  updatesLoaded = true;
+let updatesLoading = false;
+let updatesRequest = 0;
+function updRetryHtml(lead) {
+  return '<div class="upd-state"><p>' + lead + '</p><div class="upd-actions">' +
+    '<button class="btn btn-ghost btn-sm" type="button" data-upd-retry>Повторить</button>' +
+    '<a class="inline-link" href="' + releasesUrl + '" target="_blank" rel="noopener noreferrer">Открыть релизы на GitHub</a>' +
+    '</div></div>';
+}
+function wireUpdRetry() {
   const body = document.getElementById('upd-body');
+  const btn = body && body.querySelector('[data-upd-retry]');
+  if (btn) btn.addEventListener('click', () => {
+    loadUpdates(true);
+    const x = document.querySelector('.modal:not([hidden]) .modal-x');
+    if (x) x.focus();
+  });
+}
+async function loadUpdates(force) {
+  const body = document.getElementById('upd-body');
+  if (!body || updatesLoading) return;
+  if (updatesLoaded && !force) return;
+  updatesLoading = true;
+  updatesLoaded = false;
+  const reqId = ++updatesRequest;
+  if (force) body.innerHTML = '<p class="muted">Загружаем…</p>';
   try {
-    const rels = await (await fetch(apiReleases, { headers: { Accept: 'application/vnd.github+json' } })).json();
-    if (!Array.isArray(rels) || !rels.length) { body.innerHTML = '<p class="muted">Пока нет опубликованных обновлений.</p>'; return; }
+    const res = await fetch(apiReleases, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-cache' });
+    let rels = null;
+    try { rels = await res.json(); } catch (e) { rels = null; }
+    if (reqId !== updatesRequest) return;
+    if (!res.ok) {
+      const apiMsg = rels && typeof rels.message === 'string' ? rels.message : '';
+      const rateLimit = res.status === 429 ||
+        (res.status === 403 && (res.headers.get('x-ratelimit-remaining') === '0' || /rate limit/i.test(apiMsg)));
+      if (rateLimit) {
+        body.innerHTML = updRetryHtml('<b>GitHub временно ограничил число запросов.</b> История обновлений откроется позже — попробуйте ещё раз через несколько минут.');
+      } else {
+        body.innerHTML = updRetryHtml('Не удалось загрузить историю обновлений (GitHub ответил ' + res.status + ').');
+      }
+      wireUpdRetry();
+      return;
+    }
+    if (!Array.isArray(rels)) {
+      body.innerHTML = updRetryHtml('Не удалось загрузить историю обновлений: GitHub вернул неожиданный ответ.');
+      wireUpdRetry();
+      return;
+    }
+    if (!rels.length) {
+      body.innerHTML = '<p class="muted">Пока нет опубликованных обновлений.</p>';
+      updatesLoaded = true;
+      return;
+    }
     // лёгкая разметка описания релиза: абзацы, списки, подзаголовки, жирный текст
     const mdLite = (text) => {
       const inline = (s) => esc(s).replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
@@ -873,64 +1008,122 @@ async function loadUpdates() {
     body.innerHTML = rels.map((r) => {
       const date = r.published_at ? new Date(r.published_at).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
       const notes = (r.body || '').trim();
-      // версия в заголовке — акцентом: и «v1.193», и номер внутри названия «Кубок Знаний 1.148»
+      // версия в заголовке — акцентом: и «v1.204», и номер внутри названия «Кубок Знаний 1.204»
       const label = esc(r.name || r.tag_name || '').replace(/(v?\d+\.\d+(?:\.\d+)?)/, '<span class="rel-ver">$1</span>');
       return '<article class="rel"><div class="rel-head"><b>' + label + '</b><span>' + esc(date) + '</span></div>' +
         (notes ? '<div class="rel-notes">' + mdLite(notes) + '</div>' : '') + '</article>';
     }).join('');
     typograph(body);
+    updatesLoaded = true;
   } catch (e) {
-    body.innerHTML = '<p class="muted">Не удалось загрузить историю обновлений.</p>';
+    if (reqId !== updatesRequest) return;
+    body.innerHTML = updRetryHtml('Не удалось загрузить историю обновлений. Проверьте подключение к интернету.');
+    wireUpdRetry();
+  } finally {
+    if (reqId === updatesRequest) updatesLoading = false;
   }
 }
+let lastModalTrigger = null;
 function openModal(id) {
   const m = document.getElementById('modal-' + id);
   if (!m) return;
+  lastModalTrigger = document.activeElement && document.activeElement.focus ? document.activeElement : null;
+  document.querySelectorAll('.modal').forEach((x) => { if (x !== m) x.hidden = true; });
   m.hidden = false;
   document.body.classList.add('modal-open');
-  if (id === 'updates') loadUpdates();
-  const x = m.querySelector('.modal-x'); if (x) x.focus();
+  if (id === 'updates') loadUpdates(false);
+  const list = updFocusable(m);
+  if (list.length) list[0].focus();
 }
-function closeModals() {
-  document.querySelectorAll('.modal').forEach((m) => { m.hidden = true; });
+function closeModals(restoreFocus) {
+  const open = [...document.querySelectorAll('.modal')].filter((m) => !m.hidden);
+  if (!open.length) return;
+  open.forEach((m) => { m.hidden = true; });
   document.body.classList.remove('modal-open');
+  updatesRequest++;
+  updatesLoading = false;
+  if (restoreFocus !== false && lastModalTrigger && document.contains(lastModalTrigger)) lastModalTrigger.focus();
+  lastModalTrigger = null;
 }
 document.querySelectorAll('[data-modal]').forEach((el) => el.addEventListener('click', (e) => { e.preventDefault(); openModal(el.getAttribute('data-modal')); }));
-document.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', closeModals));
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModals(); });
+document.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', () => closeModals(true)));
+document.addEventListener('keydown', (e) => {
+  const open = [...document.querySelectorAll('.modal')].filter((m) => !m.hidden);
+  if (!open.length) return;
+  const m = open[open.length - 1];
+  if (e.key === 'Escape') { e.preventDefault(); closeModals(true); return; }
+  if (e.key !== 'Tab') return;
+  const list = updFocusable(m);
+  if (!list.length) { e.preventDefault(); return; }
+  const first = list[0];
+  const last = list[list.length - 1];
+  const active = document.activeElement;
+  if (e.shiftKey) {
+    if (active === first || !m.contains(active)) { e.preventDefault(); last.focus(); }
+  } else if (active === last || !m.contains(active)) {
+    e.preventDefault(); first.focus();
+  }
+});
 
-/* Мобильное меню */
+/* Мобильное меню: focus trap, Esc и возврат фокуса на кнопку */
 const menuToggle = document.querySelector('.menu-toggle');
 const mobileMenu = document.getElementById('mobile-menu');
 if (menuToggle && mobileMenu) {
-  const closeMenu = () => {
+  const menuFocusable = () => [...mobileMenu.querySelectorAll('a[href], button:not([disabled])')].filter((el) => !el.hidden);
+  const openMenu = () => {
+    mobileMenu.hidden = false;
+    menuToggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+    const first = menuFocusable()[0];
+    if (first) first.focus();
+  };
+  const closeMenu = (restoreFocus) => {
+    if (mobileMenu.hidden) return;
     mobileMenu.hidden = true;
     menuToggle.setAttribute('aria-expanded', 'false');
     document.body.classList.remove('menu-open');
+    if (restoreFocus !== false) menuToggle.focus();
   };
   menuToggle.addEventListener('click', () => {
-    const open = mobileMenu.hidden;
-    mobileMenu.hidden = !open;
-    menuToggle.setAttribute('aria-expanded', String(open));
-    document.body.classList.toggle('menu-open', open);
+    if (mobileMenu.hidden) openMenu(); else closeMenu(true);
   });
-  mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+  mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => closeMenu(false)));
+  document.addEventListener('keydown', (e) => {
+    if (mobileMenu.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeMenu(true); return; }
+    if (e.key !== 'Tab') return;
+    const items = [menuToggle, ...menuFocusable()].filter((el) => el.getClientRects().length > 0);
+    if (!items.length) return;
+    const idx = items.indexOf(document.activeElement);
+    const next = e.shiftKey
+      ? (idx <= 0 ? items.length - 1 : idx - 1)
+      : (idx === -1 || idx === items.length - 1 ? 0 : idx + 1);
+    e.preventDefault();
+    items[next].focus();
+  });
 }
 
 /* Липкая кнопка на мобильном */
 const stickyCta = document.getElementById('sticky-cta');
-const heroCta = document.querySelector('.hero-cta [data-apk="phone"]');
+const heroCta = document.querySelector('.hero-cta [data-apk="phone"], .article-cta [data-apk="phone"]');
 const siteHeader = document.querySelector('.site-header');
 if (stickyCta) {
   const syncSticky = () => {
     const headerBottom = siteHeader ? siteHeader.getBoundingClientRect().bottom : 66;
-    /* Кнопка в герое: липкая появляется, когда половина кнопки ушла под шапку. */
+    /* Кнопка в первом блоке: липкая появляется, когда половина кнопки ушла под шапку. */
     const heroRect = heroCta ? heroCta.getBoundingClientRect() : null;
     const heroPassed = heroRect
       ? heroRect.top + heroRect.height / 2 <= headerBottom
       : window.scrollY > 520;
     stickyCta.classList.toggle('show', heroPassed);
+    // скрытая кнопка не должна получать фокус и читаться скринридером
+    if (heroPassed) {
+      stickyCta.removeAttribute('inert');
+      stickyCta.removeAttribute('aria-hidden');
+    } else {
+      stickyCta.setAttribute('inert', '');
+      stickyCta.setAttribute('aria-hidden', 'true');
+    }
   };
   window.addEventListener('scroll', syncSticky, { passive: true });
   window.addEventListener('resize', syncSticky, { passive: true });
