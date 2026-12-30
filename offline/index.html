@@ -595,7 +595,7 @@ body.menu-open .sticky-cta{display:none}
           <li><svg aria-hidden="true"><use href="#i-android"/></svg><span>Android 8.0+</span></li>
         </ul>
         <div class="article-cta">
-          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
           
           <span class="btn btn-ghost rustore-soon" aria-disabled="true"><svg aria-hidden="true"><use href="#i-download"/></svg>Скоро в RuStore</span>
           <a class="btn btn-ghost" href="#hotspot">Как раздать Wi-Fi</a>
@@ -741,7 +741,7 @@ body.menu-open .sticky-cta{display:none}
             <span class="eyebrow">Приложение</span>
             <h3>Кубок Знаний</h3>
             <p>156 МБ · Android 8.0+</p>
-            <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+            <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
           </div>
         </aside>
       </div>
@@ -758,7 +758,7 @@ body.menu-open .sticky-cta{display:none}
         <p>156 МБ · Android 8.0+. Гостям приложение не нужно: они подключаются по QR-коду.</p>
         <p>Бесплатно, без покупок. В приложении показывается реклама; в партии, веб-клиенте гостей и на ТВ её нет. 12+.</p>
       </div>
-      <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
+      <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk"><svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android</a>
     </div>
   </div>
 </section>
@@ -822,7 +822,7 @@ body.menu-open .sticky-cta{display:none}
   </div>
 </footer>
 
-<a class="sticky-cta" id="sticky-cta" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk" aria-label="Скачать для Android, 156 МБ" inert aria-hidden="true">
+<a class="sticky-cta" id="sticky-cta" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk" aria-label="Скачать для Android, 156 МБ" inert aria-hidden="true">
   <svg aria-hidden="true"><use href="#i-download"/></svg>
   <span><b>Скачать для Android</b><span>156 МБ</span></span>
 </a>
@@ -914,7 +914,7 @@ const set = (sel, u) => { if (u) document.querySelectorAll(sel).forEach((a) => {
     if (first && /\.apk(\?|$)/i.test(first.getAttribute('href') || '')) return;
     const rel = await (await fetch(api, { headers: { Accept: 'application/vnd.github+json' } })).json();
     const pick = (re) => ((rel.assets || []).find((a) => re.test(a.name)) || {}).browser_download_url;
-    set('[data-apk="phone"]', pick(/^(?:Kubok|Bitva)Znaniy-phone-.*\.apk$/i));
+    set('[data-apk="phone"]', pick(/^(?:Kubok|Bitva)Znaniy-phone-sideload-.*\.apk$/i));
     set('[data-apk="tv"]', pick(/^(?:Kubok|Bitva)Znaniy-tv-.*\.apk$/i));
   } catch (e) { /* тихо: кнопки остаются со своими href */ }
 })();

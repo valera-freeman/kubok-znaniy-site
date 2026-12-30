@@ -35,7 +35,7 @@
   "softwareVersion": "v1.212",
   "datePublished": "2026-10-26",
   "dateModified": "2026-12-30",
-  "downloadUrl": "https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk",
+  "downloadUrl": "https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk",
   "url": "https://kubok-znaniy.ru/",
   "image": "https://kubok-znaniy.ru/assets/og.png",
   "screenshot": "https://kubok-znaniy.ru/assets/question.png",
@@ -538,7 +538,7 @@ body.modal-open{overflow:hidden}
         <h1>Кубок Знаний&nbsp;— викторина для компании</h1>
         <p class="lead">Ведущий запускает игру на своём телефоне, а компания подключается по QR-коду&nbsp;— без установки и без интернета. 23&nbsp;000+ заданий, 12 режимов и ТВ-экран.</p>
         <div class="hero-cta">
-          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk">
+          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk">
             <svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android
           </a>
           
@@ -759,7 +759,7 @@ body.modal-open{overflow:hidden}
         <div class="card dl-card primary" data-kz-view="phone">
           <h3><svg aria-hidden="true"><use href="#i-android"/></svg>Приложение ведущего</h3>
           <p>Ведущий игрок создаёт игру, раздаёт QR-код и играет вместе со всеми.</p>
-          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk">
+          <a class="btn btn-primary" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk">
             <svg aria-hidden="true"><use href="#i-download"/></svg>Скачать для Android
           </a>
           
@@ -793,7 +793,7 @@ body.modal-open{overflow:hidden}
         <h2>Установка на телефон и ТВ</h2>
       </div>
       <ol class="install">
-        <li><a class="inline-link" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk">Скачайте APK</a> на телефон ведущего.</li>
+        <li><a class="inline-link" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk">Скачайте APK</a> на телефон ведущего.</li>
         <li>Откройте файл и разрешите установку из «неизвестных источников», если Android спросит.</li>
         <li>Нажмите «Установить», откройте приложение и создайте игру.</li>
       </ol>
@@ -923,7 +923,7 @@ body.modal-open{overflow:hidden}
   </div>
 </div>
 
-<a class="sticky-cta" id="sticky-cta" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-1.212.apk" aria-label="Скачать для Android, 156 МБ" inert aria-hidden="true">
+<a class="sticky-cta" id="sticky-cta" data-apk="phone" href="https://github.com/valera-freeman/kubok-znaniy-apk/releases/download/v1.212/KubokZnaniy-phone-sideload-1.212.apk" aria-label="Скачать для Android, 156 МБ" inert aria-hidden="true">
   <svg aria-hidden="true"><use href="#i-download"/></svg>
   <span><b>Скачать для Android</b><span data-release="sticky-size">156 МБ</span></span>
 </a>
@@ -1041,7 +1041,7 @@ function applyRelease(rel) {
   const version = String(rel.tag_name).replace(/^v/, '');
   if (!version) return;
   document.documentElement.setAttribute('data-release-synced', version);
-  const phone = relAsset(rel, /phone-.*\.apk$/i);
+  const phone = relAsset(rel, /phone-sideload-.*\.apk$/i);
   const tv = relAsset(rel, /tv-.*\.apk$/i);
   const phoneSize = relSize(phone && phone.size);
   const tvSize = relSize(tv && tv.size);
